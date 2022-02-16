@@ -1,6 +1,6 @@
 Welcome to the operationFISH wiki!
 
-arduino.ino gets uploaded to the UNO board, and your browser opens the index.html file <br>
+arduino.ino gets uploaded to the UNO board, your browser opens the index.html file, all of the fun code stuff that changes the colours and whatever can be found in the sketch.js file <br>
 check fritzing diagrams for circuit wiring <br>
 <br>
 dont forget to change 'COM5' in the serial port code to whatever COM you're using<br>
